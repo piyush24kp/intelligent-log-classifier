@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.py[cod]
+*.joblib
+models/
+evaluation/results/
+data/raw/
+.idea/
+.vscode/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/

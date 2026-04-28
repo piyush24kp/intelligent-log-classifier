@@ -1,0 +1,12 @@
+groq
+scikit-learn
+sentence-transformers
+fastapi
+uvicorn[standard]
+streamlit
+pandas
+python-dotenv
+matplotlib
+seaborn
+joblib
+numpy
